@@ -4,5 +4,5 @@ This is an API which can be used to create custom blocks, items, fluids & gasses
 # Is EnergeticAPI easy to use?
 So that you dont need to worry, I made sure to make it as easy as possible! Creating a basic item / basic block only requires 44 lines (See examples at src > Examples)! 
 
-# How do i get started!
+# How do i get started?
 Head on over to [this Page](https://github.com/DracoFAAD/EnergeticAPI/wiki/Setup) to start your journey!
