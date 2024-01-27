@@ -1,3 +1,3 @@
 # Introduction
-* About
-* Setup
+## * About
+## * Setup
