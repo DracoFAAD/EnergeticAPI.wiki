@@ -2,6 +2,9 @@
 _We will be using Intellij for this tutorial_
 
 ## **1. Create a class**
+Create a java class and name it whatever you want.
+
+![image](https://github.com/DracoFAAD/EnergeticAPI/assets/80196823/58cfd6b2-d1c6-4693-ad14-984e16186e65)
 
 ## **2. Extend EnergeticItem**
 Extend it like in the image.
