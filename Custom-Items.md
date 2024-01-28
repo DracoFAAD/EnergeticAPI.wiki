@@ -31,3 +31,9 @@ The constructor you want to modify is the one with "float MaxEnergy". You want t
 Intellij tells you which functions you need to override, so override them all. (See image)
 
 ![image](https://github.com/DracoFAAD/EnergeticAPI/assets/80196823/0964fa19-246f-493e-90f7-c0805a3a54cc)
+
+## Implementing "createItem()"
+In this function you want to create the item. Electricity will be handled by the API.
+Example:
+
+![image](https://github.com/DracoFAAD/EnergeticAPI/assets/80196823/a5b1005e-2bef-480f-ae40-9719d0ddad86)
