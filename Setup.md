@@ -29,3 +29,14 @@ Dependency:
 ````
 implementation 'com.github.DracoFAAD:EnergeticAPI:1.0'
 ````
+
+## 2. Getting the Energetic API Instance
+
+````java
+import me.dracofaad.energeticapi.EnergeticAPI;
+
+// It will get the plugin and cast it to EnergeticAPI so that you can use it.
+EnergeticAPI energeticAPI = EnergeticAPI.getEnergeticAPI();
+````
+
+### You should be ready to start using the plugin!
