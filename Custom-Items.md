@@ -48,6 +48,18 @@ Example:
 ## 8. Implementing "onEnergyUpdated()"
 This is a function that is called when the energy of the item changes. Like the onRightClick() / onLeftClick(), you can do anything you want with it.
 
+Example:
+
+![image](https://github.com/DracoFAAD/EnergeticAPI/assets/80196823/65b6c75c-556e-4332-9ae3-1aa6742d8d91)
+
+## Useful functions
+getEnergy() -> Returns the items current Energy
+setEnergy(float Energy) -> Sets the items current Energy
+getMaxEnergy() -> Returns the items current Max Energy
+setMaxEnergy(float Energy) -> Sets the items current Max Energy
+subtractEnergy(float value) -> Subtracts current Energy
+addEnergy(float value) -> Adds to current Energy
+
 # Supported interfaces
 
 IFluidContainer, IGasContainer, IItemContainer, ITickable
