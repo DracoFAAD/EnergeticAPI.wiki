@@ -32,8 +32,22 @@ Intellij tells you which functions you need to override, so override them all. (
 
 ![image](https://github.com/DracoFAAD/EnergeticAPI/assets/80196823/0964fa19-246f-493e-90f7-c0805a3a54cc)
 
-## Implementing "createItem()"
+## 6. Implementing "createItem()"
 In this function you want to create the item. Electricity will be handled by the API.
 Example:
 
 ![image](https://github.com/DracoFAAD/EnergeticAPI/assets/80196823/a5b1005e-2bef-480f-ae40-9719d0ddad86)
+
+## 7. Implementing "onRightClick() / onLeftClick()"
+These functions are classical Events that you see when using Listeners. You can do anything you want with it.
+
+Example:
+
+![image](https://github.com/DracoFAAD/EnergeticAPI/assets/80196823/78dba026-77d8-45b1-97cb-9ea09f85c505)
+
+## 8. Implementing "onEnergyUpdated()"
+This is a function that is called when the energy of the item changes. Like the onRightClick() / onLeftClick(), you can do anything you want with it.
+
+# Supported interfaces
+
+IFluidContainer, IGasContainer, IItemContainer, ITickable
