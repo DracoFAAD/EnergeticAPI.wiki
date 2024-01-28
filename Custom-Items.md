@@ -54,10 +54,15 @@ Example:
 
 ## Useful functions
 getEnergy() -> Returns the items current Energy
+
 setEnergy(float Energy) -> Sets the items current Energy
+
 getMaxEnergy() -> Returns the items current Max Energy
+
 setMaxEnergy(float Energy) -> Sets the items current Max Energy
+
 subtractEnergy(float value) -> Subtracts current Energy
+
 addEnergy(float value) -> Adds to current Energy
 
 # Supported interfaces
