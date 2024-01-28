@@ -1,7 +1,7 @@
 ## 1. Implementation
 ### Maven
 Repository:
-````    
+````xml    
 <repositories>
     <repository>
        <id>jitpack.io</id>
@@ -11,7 +11,7 @@ Repository:
 ````
 
 Dependency:
-````
+````xml
 <dependency>
     <groupId>com.github.DracoFAAD</groupId>
     <artifactId>EnergeticAPI</artifactId>
