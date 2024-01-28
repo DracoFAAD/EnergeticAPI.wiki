@@ -10,17 +10,21 @@ Extend it like in the image.
 
 **3. Create the 2 constructors**
 Intellij will automatically create 2 constructors when its told to. If not, create it like this:
+
 ![image](https://github.com/DracoFAAD/EnergeticAPI/assets/80196823/c529de8a-c1cd-4bca-a070-eb3c701c2077)
 
 **4. Modifying 1 constructor**
 The constructor you want to modify is the one with "float MaxEnergy". You want to remove the parameter and then put a number in the super(). See image.
 
 Before
+
 ![image](https://github.com/DracoFAAD/EnergeticAPI/assets/80196823/8f89e13c-f05f-492e-8e00-ae58e9e75110)
 
 After
+
 ![image](https://github.com/DracoFAAD/EnergeticAPI/assets/80196823/9a697438-c577-45dd-8d66-9b6ea6846b2a)
 
 **5. Overriding required functions**
 Intellij tells you which functions you need to override, so override them all. (See image)
+
 ![image](https://github.com/DracoFAAD/EnergeticAPI/assets/80196823/0964fa19-246f-493e-90f7-c0805a3a54cc)
