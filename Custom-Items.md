@@ -1,30 +1,30 @@
 # How to create custom items
 _We will be using Intellij for this tutorial_
 
-**1. Create a class**
+## **1. Create a class**
 
-**2. Extend EnergeticItem**
+## **2. Extend EnergeticItem**
 Extend it like in the image.
 
 ![image](https://github.com/DracoFAAD/EnergeticAPI/assets/80196823/13af0726-1ee0-4e6e-ae67-d98f136c91ae)
 
-**3. Create the 2 constructors**
+## **3. Create the 2 constructors**
 Intellij will automatically create 2 constructors when its told to. If not, create it like this:
 
 ![image](https://github.com/DracoFAAD/EnergeticAPI/assets/80196823/c529de8a-c1cd-4bca-a070-eb3c701c2077)
 
-**4. Modifying 1 constructor**
+## **4. Modifying 1 constructor**
 The constructor you want to modify is the one with "float MaxEnergy". You want to remove the parameter and then put a number in the super(). See image.
 
-Before
+# Before
 
 ![image](https://github.com/DracoFAAD/EnergeticAPI/assets/80196823/8f89e13c-f05f-492e-8e00-ae58e9e75110)
 
-After
+# After
 
 ![image](https://github.com/DracoFAAD/EnergeticAPI/assets/80196823/9a697438-c577-45dd-8d66-9b6ea6846b2a)
 
-**5. Overriding required functions**
+## **5. Overriding required functions**
 Intellij tells you which functions you need to override, so override them all. (See image)
 
 ![image](https://github.com/DracoFAAD/EnergeticAPI/assets/80196823/0964fa19-246f-493e-90f7-c0805a3a54cc)
