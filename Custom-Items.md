@@ -5,6 +5,7 @@ _We will be using Intellij for this tutorial_
 
 **2. Extend EnergeticItem**
 Extend it like in the image.
+
 ![image](https://github.com/DracoFAAD/EnergeticAPI/assets/80196823/13af0726-1ee0-4e6e-ae67-d98f136c91ae)
 
 **3. Create the 2 constructors**
