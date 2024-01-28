@@ -21,12 +21,12 @@ Dependency:
 
 ### Gradle
 Repository:
-````
+````gradle
 maven { url 'https://jitpack.io' }
 ````
 
 Dependency:
-````
+````gradle
 implementation 'com.github.DracoFAAD:EnergeticAPI:1.0'
 ````
 
